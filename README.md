@@ -8,3 +8,5 @@ of `[10, 20, 30, 40, 50, 60]` with a threshold of 15.
 | File | Description |
 |------|-------------|
 | `lab4_sampling_coding_variant7.ipynb` | Notebook with the code (variant 7 and the manual examples) |
+| `lab4_sampling_coding_variant7_notebook.pdf` | Notebook exported to PDF |
+| `lab4_report_variant7.pdf` | Report |
